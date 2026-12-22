@@ -1,7 +1,7 @@
 {
   "name": "kanhu-mishra-portfolio",
-  "version": "1.0.0",
-  "description": "Premium portfolio website of Kanhu Charan Mishra, Data Analyst",
+  "version": "2.0.0",
+  "description": "AI Engineer portfolio of Kanhu Charan Mishra — LLMs, RAG Systems, NLP Transformers, and Computer Vision",
   "main": "index.html",
   "scripts": {
     "dev": "vite",
@@ -10,9 +10,13 @@
   },
   "keywords": [
     "portfolio",
-    "data-analyst",
-    "python",
-    "sql"
+    "ai-engineer",
+    "llm",
+    "rag",
+    "nlp",
+    "computer-vision",
+    "fastapi",
+    "pytorch"
   ],
   "author": "Kanhu Charan Mishra",
   "license": "ISC",
